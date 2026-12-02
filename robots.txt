@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://monforteusinagem.com.br/sitemap.xml
